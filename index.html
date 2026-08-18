@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#050812">
+  <title>Para Kiara ♡</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="ruido"></div>
+
+
+  <main id="inicio" class="pantalla activa">
+    <div class="terminal">
+      <div class="barra">
+        <span>♡</span>
+        <span>para_kiara</span>
+        <div class="ventana-botones"><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="terminal-contenido">
+        <p class="verde">> conexión establecida...</p>
+        <p>> preparando algo para alguien especial...</p>
+        <p class="azul">> esto es solamente para ti.</p>
+        <button id="iniciar" class="boton">ENTRAR</button>
+      </div>
+    </div>
+  </main>
+
+
+  <main id="historia" class="pantalla">
+    <div class="historia-contenido">
+      <div class="contador" id="contador">01 / 13</div>
+      <p id="frase" class="frase"></p>
+      <div class="barra-tiempo"><span id="progreso"></span></div>
+      <button id="continuar" class="boton oculto">CONTINUAR</button>
+      <p class="toca">Toca la pantalla si quieres avanzar ♡</p>
+    </div>
+  </main>
+
+
+  <main id="cosas" class="pantalla">
+    <div class="seccion">
+      <p class="etiqueta">ALGO QUE QUIERO DECIRTE</p>
+      <h2>No sé si te lo digo lo suficiente...</h2>
+      <div class="tarjeta" id="tarjeta"></div>
+      <div class="barra-tiempo"><span id="progresoCosa"></span></div>
+      <button id="siguienteCosa" class="boton">CONTINUAR</button>
+    </div>
+  </main>
+
+
+  <main id="fotos" class="pantalla fotos-pantalla">
+    <div id="lluviaFotos"></div>
+
+    <div class="halo"></div>
+    <div class="seccion belleza">
+      <p class="etiqueta">Y HAY ALGO MÁS...</p>
+      <div class="texto-belleza">
+        <p>En todas y en cada una de tus etapas</p>
+        <p>siempre te ves</p>
+        <span>hermosa💗.</span>
+        <span>preciosa💗.</span>
+        <span>linda💗.</span>
+        <span>bella💗.</span>
+        <span>guapa💗.</span>
+        <strong>Y simplemente increíble.💘</strong>
+      </div>
+      <p class="subtexto">Como podes ser tan preciosa?.</p>
+      <button id="continuarFotos" class="boton">CONTINUAR</button>
+    </div>
+  </main>
+
+
+  <main id="declaracion" class="pantalla">
+    <div class="declaracion-contenido">
+      <div class="corazon-pequeno">♡</div>
+      <p class="suave">Kiara...</p>
+      <p class="grande">Hay algo que llevo un rato queriendo decirte.</p>
+      <p class="grande">Me gustas.</p>
+      <p class="enorme">Muchísimo.</p>
+      <button id="mostrarPregunta" class="boton">CONTINUAR</button>
+    </div>
+  </main>
+
+
+  <main id="pregunta" class="pantalla">
+    <div class="pregunta-contenido">
+      <p class="suave">Y después de todo esto...</p>
+      <h1>¿Quieres ser mi novia?</h1>
+
+      <p class="promesa">
+        Quiero que seas parte de mi presente y, si tú quieres,
+        también de todos nuestros futuros.
+      </p>
+
+      <p class="promesa secundaria">
+        Quiero conocerte más, compartir momentos contigo y descubrir
+        todo lo bonito que todavía nos queda por vivir.
+      </p>
+
+      <div class="botones-finales">
+        <button id="si" class="boton boton-si">SÍ ♡</button>
+        <button id="no" class="boton boton-no">NO...</button>
+      </div>
+
+      <p id="mensajeNo" class="mensaje-no"></p>
+    </div>
+  </main>
+
+
+  <main id="final" class="pantalla final">
+    <div id="lluviaFinal"></div>
+    <div class="brillo-final"></div>
+
+    <div class="final-contenido">
+      <p class="final-superior">KIARA...</p>
+      <h1>I LOVE YOU</h1>
+      <div class="corazon-grande">♥</div>
+
+      <div class="promesa-final">
+        <p>Te prometo te darte mi futuro, tambien mi corazón, mi cuerpo y todo mi ser.</p>
+        <p>Estaremos juntos para siempre.</p>
+        <p>De verdad.. Kiara.</p>
+      </div>
+
+      <p class="firma">— Para Kiara, con todo mi corazón ♡</p>
+    </div>
+  </main>
+
+  <audio id="musicaSi" src="musica/amor.mp3" preload="auto"></audio>
+  <audio id="musicaNo" src="musica/Rude.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
